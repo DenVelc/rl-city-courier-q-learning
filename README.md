@@ -74,7 +74,7 @@ Easy env     -> success rate: 100.0% | avg steps: 18.0
 ## 5. Project Structure
 
 ```
-rl-city-courier/
+rl-city-courier-q-learning/
 │
 ├── assets/                     # Generated training plots
 │   ├── rewards_plot.png
@@ -86,7 +86,6 @@ rl-city-courier/
 │   ├── make_schema.py           # Initialization script (if required)
 │   └── train.py                 # Main training script
 │
-├── .venv/                       # Virtual environment (do not commit to Git)
 │
 └── README.md                    # Project documentation
 ```
